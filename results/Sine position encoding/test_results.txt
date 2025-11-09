@@ -1,0 +1,52 @@
+测试集 BLEU 分数: 22.87
+================================================================================
+示例 1:
+  [英文原文 (EN)]: Several years ago here at TED, Peter Skillman  introduced a design challenge  called the marshmallow challenge.
+  [模型生成 (DE)]: Vor einigen Jahren hier bei TED , Peter   stellte eine Design-Herausforderung , die das Marshmallow Herausforderung brachte .
+  [参考答案 (DE)]: Vor einigen Jahren , hier bei TED , stellte Peter einen Design-Wettbewerb namens " Die " vor .
+--------------------------------------------------------------------------------
+示例 2:
+  [英文原文 (EN)]: And the idea's pretty simple:  Teams of four have to build the tallest free-standing structure  out of 20 sticks of spaghetti,  one yard of tape, one yard of string  and a marshmallow.
+  [模型生成 (DE)]: Und die Idee ist ziemlich einfach :   Konzentrierte Bau von 20   aus   1 , 1 /   und ein Garten der   und ein Marshmallow .
+  [参考答案 (DE)]: Die Idee ist ziemlich einfach . müssen die größtmögliche Struktur mit 20 Spaghetti , ca. 1 m Klebeband , ca. 1 m Faden und einem Marshmallow bauen .
+--------------------------------------------------------------------------------
+示例 3:
+  [英文原文 (EN)]: The marshmallow has to be on top.
+  [模型生成 (DE)]: Das Marshmallow muss an der Spitze sein .
+  [参考答案 (DE)]: Der Marshmallow muss oben drauf sein .
+--------------------------------------------------------------------------------
+示例 4:
+  [英文原文 (EN)]: And, though it seems really simple, it's actually pretty hard  because it forces people  to collaborate very quickly.
+  [模型生成 (DE)]: Und es scheint wirklich einfach , es ist wirklich ziemlich schwer   weil es Menschen macht , sehr schnell zu kooperieren .
+  [参考答案 (DE)]: Und , obwohl es wirklich einfach scheint , ist es tatsächlich richtig schwer , weil es Leute drängt sehr schnell zusammenzuarbeiten .
+--------------------------------------------------------------------------------
+示例 5:
+  [英文原文 (EN)]: And so, I thought this was an interesting idea,  and I incorporated it into a design workshop.
+  [模型生成 (DE)]: Und so dachte ich , das war eine interessante Idee ,   und ich habe sie in eine Schreibwerkstatt integriert .
+  [参考答案 (DE)]: Und so dachte ich , dass dies eine interessante Idee ist und ich habe es in einen verwandelt .
+--------------------------------------------------------------------------------
+示例 6:
+  [英文原文 (EN)]: And it was a huge success.
+  [模型生成 (DE)]: Und es war ein riesiger Erfolg .
+  [参考答案 (DE)]: Es war ein riesiger Erfolg .
+--------------------------------------------------------------------------------
+示例 7:
+  [英文原文 (EN)]: And since then, I've conducted  about 70 design workshops across the world  with students and designers and architects,  even the CTOs of the Fortune 50,  and there's something about this exercise  that reveals very deep lessons  about the nature of collaboration,  and I'd like to share some of them with you.
+  [模型生成 (DE)]: Und seitdem habe ich über 70 betrieben .   Mit Studenten und Designern und Architekten durchgeführt .   Und selbst die der von 50 ,   und es gibt eine tiefe Lektionen , die sehr klare Lektionen über die Natur der Zusammenarbeit zeigt .   und ich möchte Ihnen einige davon teilen .
+  [参考答案 (DE)]: Seitdem habe ich ungefähr 70 Workshops weltweit durchgeführt , mit Studenten , Entwicklern und Architekten , sogar mit der und da ist etwas an dieser Aufgabe , was tiefe Eindrücke in die Natur der Zusammenarbeit ermöglicht und ich möchte einige davon mit Ihnen teilen .
+--------------------------------------------------------------------------------
+示例 8:
+  [英文原文 (EN)]: So, normally, most people begin  by orienting themselves to the task.
+  [模型生成 (DE)]: Normalerweise beginnen die meisten Leute , die sich selbst in die Aufgabe einschleichen .
+  [参考答案 (DE)]: Normalerweise starten die meisten Leute sich selbst bezüglich der Aufgabe zu orientieren .
+--------------------------------------------------------------------------------
+示例 9:
+  [英文原文 (EN)]: They talk about it, they figure out what it's going to look like,  they jockey for power.
+  [模型生成 (DE)]: Sie sprechen darüber , wie sie aussehen wird ,   sie wenden sich an Macht .
+  [参考答案 (DE)]: Sie reden darüber , sie überlegen , wie es aussehen wird , sie um Macht ,
+--------------------------------------------------------------------------------
+示例 10:
+  [英文原文 (EN)]: Then they spend some time planning, organizing,  they sketch and they lay out spaghetti.
+  [模型生成 (DE)]: Dann verbringen sie eine , organisieren ,   sie zeichnen und machen Spaghetti .
+  [参考答案 (DE)]: dann investieren Sie ein wenig Zeit in Planung und Organisation . Sie skizzieren und legen Spaghetti aus .
+--------------------------------------------------------------------------------
